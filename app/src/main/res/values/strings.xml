@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Settings Project</string>
+    <string name="settings_title">Configurações</string>
+    <string name="settings_consent">Aceitar cookies e políticas de privacidade</string>
+    <string name="settings_mobile_data">Download via dados móveis</string>
+    <string name="settings_text_size">Tamanho da fonte</string>
+    <string name="settings_payment_method">Método de pagamento</string>
+    <string name="payment_credit_card">Cartão de Crédito</string>
+    <string name="payment_paypal">PayPal</string>
+    <string name="payment_bank_transfer">Transferência Bancária</string>
+    <string name="settings_sign_out">Sair da Conta</string>
+    <string name="settings_sign_out_title">Sign Out</string>
+    <string name="settings_sign_out_confirm">Tem certeza que deseja sair da sua conta?</string>
+    <string name="settings_cancel">Cancelar</string>
+    <string name="settings_ok">Confirmar</string>
+    <string name="profile_image_description">Foto de Perfil</string>
+</resources>
